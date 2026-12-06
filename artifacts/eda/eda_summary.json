@@ -1,0 +1,95 @@
+{
+  "city": "Karachi",
+  "total_rows": 8784,
+  "total_features": 75,
+  "start_timestamp": "2025-12-04 00:00:00",
+  "end_timestamp": "2026-12-04 23:00:00",
+  "lag_24h_autocorrelation": {
+    "aqi": 0.699,
+    "temperature_c": 0.968,
+    "precipitation_mm": 0.013,
+    "humidity_pct": 0.83,
+    "uv_index": 0.981,
+    "wind_speed_kmh": 0.709
+  },
+  "stats": [
+    {
+      "metric": "aqi",
+      "count": 8784,
+      "missing_count": 0,
+      "mean": 88.117,
+      "std": 20.937,
+      "min": 41.0,
+      "q25": 74.0,
+      "median": 83.0,
+      "q75": 98.0,
+      "max": 176.0,
+      "skewness": 1.212
+    },
+    {
+      "metric": "temperature_c",
+      "count": 8784,
+      "missing_count": 0,
+      "mean": 26.568,
+      "std": 4.582,
+      "min": 9.3,
+      "q25": 23.9,
+      "median": 27.5,
+      "q75": 29.6,
+      "max": 41.2,
+      "skewness": -0.677
+    },
+    {
+      "metric": "precipitation_mm",
+      "count": 8784,
+      "missing_count": 0,
+      "mean": 0.013,
+      "std": 0.151,
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.0,
+      "max": 7.8,
+      "skewness": 38.069
+    },
+    {
+      "metric": "humidity_pct",
+      "count": 8784,
+      "missing_count": 0,
+      "mean": 66.284,
+      "std": 19.839,
+      "min": 7.0,
+      "q25": 54.0,
+      "median": 70.0,
+      "q75": 82.0,
+      "max": 100.0,
+      "skewness": -0.713
+    },
+    {
+      "metric": "uv_index",
+      "count": 8784,
+      "missing_count": 0,
+      "mean": 1.632,
+      "std": 2.563,
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 2.7,
+      "max": 11.7,
+      "skewness": 1.546
+    },
+    {
+      "metric": "wind_speed_kmh",
+      "count": 8784,
+      "missing_count": 0,
+      "mean": 10.918,
+      "std": 4.461,
+      "min": 0.2,
+      "q25": 7.6,
+      "median": 10.7,
+      "q75": 14.1,
+      "max": 25.0,
+      "skewness": 0.18
+    }
+  ]
+}
