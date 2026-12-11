@@ -1,0 +1,51 @@
+{
+  "metric": "uv_index",
+  "winner_family": "RandomForest",
+  "beats_naive_baseline": false,
+  "naive_rmse": 0.291,
+  "rmse": 0.2945,
+  "mae": 0.1006,
+  "r2": 0.9811,
+  "top_shap_features": [
+    {
+      "feature": "uv_index",
+      "mean_abs_shap": 1.48355
+    },
+    {
+      "feature": "uv_index_lag_24h",
+      "mean_abs_shap": 0.16445
+    },
+    {
+      "feature": "uv_index_diff_24h",
+      "mean_abs_shap": 0.01389
+    },
+    {
+      "feature": "uv_index_roll_std_24h",
+      "mean_abs_shap": 0.01099
+    },
+    {
+      "feature": "pm_ratio",
+      "mean_abs_shap": 0.00937
+    },
+    {
+      "feature": "pm10",
+      "mean_abs_shap": 0.00808
+    },
+    {
+      "feature": "hour_cos",
+      "mean_abs_shap": 0.00735
+    },
+    {
+      "feature": "uv_index_roll_std_6h",
+      "mean_abs_shap": 0.00634
+    },
+    {
+      "feature": "uv_index_roll_mean_6h",
+      "mean_abs_shap": 0.00594
+    },
+    {
+      "feature": "day_of_year",
+      "mean_abs_shap": 0.00464
+    }
+  ]
+}

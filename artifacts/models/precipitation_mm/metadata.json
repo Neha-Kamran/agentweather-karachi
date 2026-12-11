@@ -1,0 +1,51 @@
+{
+  "metric": "precipitation_mm",
+  "winner_family": "LSTM",
+  "beats_naive_baseline": true,
+  "naive_rmse": 0.054,
+  "rmse": 0.038,
+  "mae": 0.0084,
+  "r2": 0.0196,
+  "top_shap_features": [
+    {
+      "feature": "temperature_c_roll_std_24h",
+      "mean_abs_shap": 0.01847
+    },
+    {
+      "feature": "event_timestamp",
+      "mean_abs_shap": 0.00693
+    },
+    {
+      "feature": "wind_dir_cos",
+      "mean_abs_shap": 0.00667
+    },
+    {
+      "feature": "temperature_c_diff_1h",
+      "mean_abs_shap": 0.00301
+    },
+    {
+      "feature": "wind_speed_kmh_roll_std_24h",
+      "mean_abs_shap": 0.00267
+    },
+    {
+      "feature": "wind_speed_kmh_diff_3h",
+      "mean_abs_shap": 0.00263
+    },
+    {
+      "feature": "wind_speed_kmh_roll_mean_6h",
+      "mean_abs_shap": 0.00244
+    },
+    {
+      "feature": "wind_speed_kmh",
+      "mean_abs_shap": 0.00215
+    },
+    {
+      "feature": "humidity_pct_roll_mean_24h",
+      "mean_abs_shap": 0.00212
+    },
+    {
+      "feature": "wind_direction_deg",
+      "mean_abs_shap": 0.00202
+    }
+  ]
+}

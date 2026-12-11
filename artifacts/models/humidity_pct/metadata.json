@@ -1,0 +1,51 @@
+{
+  "metric": "humidity_pct",
+  "winner_family": "SARIMAX",
+  "beats_naive_baseline": true,
+  "naive_rmse": 14.7699,
+  "rmse": 14.6131,
+  "mae": 9.9928,
+  "r2": 0.611,
+  "top_shap_features": [
+    {
+      "feature": "humidity_pct",
+      "mean_abs_shap": 20.07679
+    },
+    {
+      "feature": "event_timestamp",
+      "mean_abs_shap": 3.3486
+    },
+    {
+      "feature": "ozone",
+      "mean_abs_shap": 1.17031
+    },
+    {
+      "feature": "temperature_c_roll_mean_24h",
+      "mean_abs_shap": 1.06907
+    },
+    {
+      "feature": "humidity_pct_roll_mean_24h",
+      "mean_abs_shap": 0.96931
+    },
+    {
+      "feature": "temperature_c_roll_std_24h",
+      "mean_abs_shap": 0.47362
+    },
+    {
+      "feature": "uv_index_roll_mean_6h",
+      "mean_abs_shap": 0.4265
+    },
+    {
+      "feature": "aqi_diff_24h",
+      "mean_abs_shap": 0.39736
+    },
+    {
+      "feature": "wind_speed_kmh_roll_mean_24h",
+      "mean_abs_shap": 0.32041
+    },
+    {
+      "feature": "pm_ratio",
+      "mean_abs_shap": 0.31514
+    }
+  ]
+}
